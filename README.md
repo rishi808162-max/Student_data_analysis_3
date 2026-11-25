@@ -4,7 +4,7 @@ A Python and Pandas based project for analyzing student academic performance, pl
 
 ---
 
-## 🎯 Project Objective
+## 🎯 Project Objectives
 
 The project analyzes a cleaned student dataset to extract meaningful insights using **Pandas and NumPy**.
 
